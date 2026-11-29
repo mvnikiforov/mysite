@@ -238,7 +238,7 @@ h1 em {
 }
 
 .compare {
-  --pos: 50%;
+  --pos: 38%;
   position: relative;
   aspect-ratio: 4 / 3;
   border-radius: 22px;
