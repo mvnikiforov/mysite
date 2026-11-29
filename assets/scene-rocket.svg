@@ -52,9 +52,9 @@
     <path d="M420 74l1.8 5.2 5.2 1.8-5.2 1.8L420 88l-1.8-5.2-5.2-1.8 5.2-1.8z"/>
   </g>
 
-  <ellipse cx="300" cy="336" rx="34" ry="26" fill="#FFB347" opacity=".35" filter="url(#soft)"/>
+  <ellipse cx="320" cy="336" rx="34" ry="26" fill="#FFB347" opacity=".35" filter="url(#soft)"/>
 
-  <g transform="translate(300 268) scale(1.55) translate(-100 -100)" stroke="#241C15" stroke-width="2.4" stroke-linejoin="round">
+  <g transform="translate(320 268) scale(1.55) translate(-100 -100)" stroke="#241C15" stroke-width="2.4" stroke-linejoin="round">
     <path d="M100 20c18 20 26 50 26 78H74c0-28 8-58 26-78Z" fill="#FBF3E4"/>
     <path d="M100 20c12 14 20 36 23 56H77c3-20 10-42 23-56Z" fill="#E4572E"/>
     <circle cx="100" cy="58" r="13" fill="#59A7E8"/>
