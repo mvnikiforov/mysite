@@ -238,7 +238,7 @@ h1 em {
 }
 
 .compare {
-  --pos: 55%;
+  --pos: 50%;
   position: relative;
   aspect-ratio: 4 / 3;
   border-radius: 22px;
@@ -626,7 +626,7 @@ h2 {
 /* ---------- upload ---------- */
 
 .upload {
-  padding-bottom: 4.5rem;
+  padding-bottom: 2.5rem;
 }
 
 .upload-panel {
@@ -745,7 +745,7 @@ h2 {
 /* ---------- faq ---------- */
 
 .faq {
-  padding-top: 4.5rem;
+  padding-top: 4rem;
   padding-bottom: 4.5rem;
 }
 
