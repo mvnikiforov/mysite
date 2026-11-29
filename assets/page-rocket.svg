@@ -24,7 +24,7 @@
     <rect x="104" y="74" width="432" height="330" rx="3" fill="none" stroke="#EFE2CE" stroke-width="2"/>
   </g>
 
-  <g transform="translate(320 240) scale(1.5) translate(-100 -100)" stroke="#241C15" stroke-width="5.6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(320 268) scale(1.5) translate(-100 -100)" stroke="#241C15" stroke-width="5.6" fill="none" stroke-linecap="round" stroke-linejoin="round">
     <path d="M100 18c18 20 26 50 26 78H74c0-28 8-58 26-78Z"/>
     <circle cx="100" cy="60" r="13"/>
     <path d="M74 74 52 116l22-12"/>
