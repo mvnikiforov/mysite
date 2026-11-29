@@ -883,6 +883,17 @@ h2 {
   }
 }
 
+@media (max-width: 560px) {
+  .hero .actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero .actions .btn {
+    width: 100%;
+  }
+}
+
 @media (max-width: 420px) {
   .grid-cards {
     grid-template-columns: 1fr;
