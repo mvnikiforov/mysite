@@ -3,55 +3,350 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Мой сайт</title>
-    <meta name="description" content="Личный сайт. Каждое сохранение автоматически попадает в GitHub." />
+    <title>Оживи — раскраски для мальчиков 4–6 лет</title>
+    <meta
+      name="description"
+      content="Бесплатные раскраски с крупными контурами для мальчиков 4–6 лет. Распечатайте, раскрасьте и оживите рисунок: нейросеть поместит его в нарисованный мир."
+    />
+    <meta name="theme-color" content="#fff7ec" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;700;900&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="styles.css" />
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>" />
+    <link rel="icon" href="assets/rocket-line.svg" />
   </head>
   <body>
-    <header>
-      <a class="logo" href="/">мой&nbsp;сайт</a>
-      <nav>
-        <a href="#about">О сайте</a>
-        <a href="https://github.com/mvnikiforov/mysite" target="_blank" rel="noopener">GitHub</a>
-      </nav>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="logo" href="/"
+          ><span class="logo-mark" aria-hidden="true">✦</span> оживи</a
+        >
+        <nav class="main-nav" aria-label="Основная навигация">
+          <a href="#library">Раскраски</a>
+          <a href="#how">Как работает</a>
+          <a href="#pricing">Цена</a>
+        </nav>
+        <a class="btn btn-primary btn-sm" href="#upload">Оживить рисунок</a>
+      </div>
     </header>
 
     <main>
-      <section class="hero">
-        <h1>Привет. Это мой сайт.</h1>
-        <p class="lead">
-          Он живёт в GitHub-репозитории. Любое изменение файлов сохраняется,
-          коммитится и публикуется автоматически.
-        </p>
-        <div class="actions">
-          <a class="button" href="#about">Как это работает</a>
-          <a class="button ghost" href="https://github.com/mvnikiforov/mysite" target="_blank" rel="noopener">Открыть репозиторий</a>
+      <section class="hero wrap">
+        <div class="hero-copy">
+          <p class="eyebrow">Для мальчиков 4–6 лет</p>
+          <h1>Раскраска, <em>которая оживает</em></h1>
+          <p class="lead">
+            Скачайте контур, распечатайте и раскрасьте. Сфотографируйте рисунок —
+            нейросеть поместит его в нарисованный мир: космос, стройку или джунгли.
+            Первая генерация бесплатно.
+          </p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#library">Выбрать раскраску</a>
+            <a class="btn btn-ghost" href="#how">Как это работает</a>
+          </div>
+          <ul class="hero-facts">
+            <li>Крупные контуры</li>
+            <li>PDF A4</li>
+            <li>Без регистрации</li>
+          </ul>
+        </div>
+
+        <figure class="hero-demo">
+          <div class="compare" id="compare">
+            <img
+              class="compare-img before"
+              src="assets/page-rocket.svg"
+              alt="Раскраска с ракетой на листе бумаги"
+            />
+            <img
+              class="compare-img after"
+              src="assets/scene-rocket.svg"
+              alt="Та же ракета, раскрашенная и помещённая в космический пейзаж"
+            />
+            <span class="tag tag-before">До</span>
+            <span class="tag tag-after">После</span>
+            <span class="compare-handle" aria-hidden="true"></span>
+            <input
+              class="compare-range"
+              type="range"
+              min="0"
+              max="100"
+              value="55"
+              aria-label="Сравнить раскраску и результат"
+            />
+          </div>
+          <figcaption>Раскраска → сцена. Двигайте ползунок.</figcaption>
+        </figure>
+      </section>
+
+      <div class="trust">
+        <div class="wrap trust-inner">
+          <span>Крупные контуры для руки 4–6 лет</span>
+          <span>Печать A4 в один клик</span>
+          <span>Без регистрации и всплывающих окон</span>
+          <span>Первая генерация бесплатно</span>
+        </div>
+      </div>
+
+      <section class="section wrap" id="how">
+        <div class="section-head">
+          <h2>Как рисунок попадает в сцену</h2>
+          <p>
+            Четыре шага, без приложений и регистрации. Нужен только телефон и
+            принтер — или можно раскрасить на экране планшета.
+          </p>
+        </div>
+        <div class="steps">
+          <article class="step">
+            <span class="step-num">1</span>
+            <h3>Скачайте и распечатайте</h3>
+            <p>Один лист A4, крупные контуры. Хватает обычной бумаги.</p>
+          </article>
+          <article class="step">
+            <span class="step-num">2</span>
+            <h3>Раскрасьте</h3>
+            <p>Карандаши, фломастеры или краски — <em>как удобно ребёнку</em>.</p>
+          </article>
+          <article class="step">
+            <span class="step-num">3</span>
+            <h3>Сфотографируйте</h3>
+            <p>Сверху, при ровном свете, чтобы лист попал целиком.</p>
+          </article>
+          <article class="step">
+            <span class="step-num">4</span>
+            <h3>Оживите</h3>
+            <p>Нейросеть дорисует мир вокруг. <em>30–60 секунд</em>.</p>
+          </article>
         </div>
       </section>
 
-      <section id="about" class="cards">
-        <article>
-          <h2>1. Правите файлы</h2>
-          <p>Меняете <code>index.html</code> или <code>styles.css</code> в любом редакторе.</p>
-        </article>
-        <article>
-          <h2>2. Сохраняете</h2>
-          <p>Через несколько секунд изменения уходят в GitHub отдельным коммитом.</p>
-        </article>
-        <article>
-          <h2>3. Сайт обновляется</h2>
-          <p>GitHub Actions собирает страницу и публикует её на GitHub Pages.</p>
-        </article>
+      <section class="section wrap" id="library">
+        <div class="section-head">
+          <h2>Выберите раскраску</h2>
+          <p>
+            Коллекция пополняется. Пока — шесть рисунков, которые нравятся
+            мальчикам 4–6 лет: транспорт, космос, роботы.
+          </p>
+        </div>
+
+        <div class="chips" role="group" aria-label="Фильтр по темам">
+          <button class="chip" type="button" data-filter="all" aria-pressed="true">Все</button>
+          <button class="chip" type="button" data-filter="transport" aria-pressed="false">Транспорт</button>
+          <button class="chip" type="button" data-filter="space" aria-pressed="false">Космос</button>
+          <button class="chip" type="button" data-filter="robots" aria-pressed="false">Роботы</button>
+          <button class="chip" type="button" data-filter="water" aria-pressed="false">Вода</button>
+          <button class="chip" type="button" data-filter="sky" aria-pressed="false">Небо</button>
+        </div>
+
+        <div class="grid-cards" id="cards">
+          <article class="card" data-theme="space">
+            <a class="card-art" href="assets/rocket-line.svg" download>
+              <img src="assets/rocket-line.svg" alt="Раскраска «Ракета»" loading="lazy" width="200" height="200" />
+            </a>
+            <div class="card-body">
+              <h3>Ракета</h3>
+              <p class="meta">4–6 лет · простая</p>
+              <a class="btn" href="assets/rocket-line.svg" download="raketa-raskraska.svg">Скачать лист</a>
+            </div>
+          </article>
+
+          <article class="card" data-theme="transport">
+            <a class="card-art" href="assets/car-line.svg" download>
+              <img src="assets/car-line.svg" alt="Раскраска «Гоночная машина»" loading="lazy" width="200" height="200" />
+            </a>
+            <div class="card-body">
+              <h3>Гоночная машина</h3>
+              <p class="meta">4–6 лет · простая</p>
+              <a class="btn" href="assets/car-line.svg" download="mashina-raskraska.svg">Скачать лист</a>
+            </div>
+          </article>
+
+          <article class="card" data-theme="robots">
+            <a class="card-art" href="assets/robot-line.svg" download>
+              <img src="assets/robot-line.svg" alt="Раскраска «Робот»" loading="lazy" width="200" height="200" />
+            </a>
+            <div class="card-body">
+              <h3>Робот</h3>
+              <p class="meta">4–6 лет · простая</p>
+              <a class="btn" href="assets/robot-line.svg" download="robot-raskraska.svg">Скачать лист</a>
+            </div>
+          </article>
+
+          <article class="card" data-theme="transport">
+            <a class="card-art" href="assets/truck-line.svg" download>
+              <img src="assets/truck-line.svg" alt="Раскраска «Грузовик»" loading="lazy" width="200" height="200" />
+            </a>
+            <div class="card-body">
+              <h3>Грузовик</h3>
+              <p class="meta">4–6 лет · простая</p>
+              <a class="btn" href="assets/truck-line.svg" download="gruzovik-raskraska.svg">Скачать лист</a>
+            </div>
+          </article>
+
+          <article class="card" data-theme="water">
+            <a class="card-art" href="assets/ship-line.svg" download>
+              <img src="assets/ship-line.svg" alt="Раскраска «Корабль»" loading="lazy" width="200" height="200" />
+            </a>
+            <div class="card-body">
+              <h3>Корабль</h3>
+              <p class="meta">4–6 лет · средняя</p>
+              <a class="btn" href="assets/ship-line.svg" download="korabl-raskraska.svg">Скачать лист</a>
+            </div>
+          </article>
+
+          <article class="card" data-theme="sky">
+            <a class="card-art" href="assets/plane-line.svg" download>
+              <img src="assets/plane-line.svg" alt="Раскраска «Самолёт»" loading="lazy" width="200" height="200" />
+            </a>
+            <div class="card-body">
+              <h3>Самолёт</h3>
+              <p class="meta">4–6 лет · средняя</p>
+              <a class="btn" href="assets/plane-line.svg" download="samolyot-raskraska.svg">Скачать лист</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section wrap" id="pricing">
+        <div class="section-head">
+          <h2>Сколько стоит оживить</h2>
+          <p>
+            Раскраски и печать — бесплатно и без ограничений. Платите только за
+            превращение рисунка в сцену.
+          </p>
+        </div>
+
+        <div class="plans">
+          <article class="plan">
+            <h3>Первая генерация</h3>
+            <p class="plan-price">0 ₽ <span>один раз</span></p>
+            <ul>
+              <li>Полный результат без водяных знаков</li>
+              <li>Скачивание в высоком разрешении</li>
+              <li>Чтобы понять, как это работает</li>
+            </ul>
+            <a class="btn btn-ghost" href="#upload">Попробовать</a>
+          </article>
+
+          <article class="plan featured">
+            <span class="plan-badge">Выбор пап</span>
+            <h3>Пакет «Пять сцен»</h3>
+            <p class="plan-price">590 ₽ <span>118 ₽ за картинку</span></p>
+            <ul>
+              <li>Пять генераций на любые рисунки</li>
+              <li>Сцены на выбор: космос, стройка, джунгли</li>
+              <li>Не сгорают, если ребёнок передумал</li>
+            </ul>
+            <a class="btn btn-primary" href="#upload">Взять пакет</a>
+          </article>
+
+          <article class="plan">
+            <h3>Одна генерация</h3>
+            <p class="plan-price">149 ₽ <span>за картинку</span></p>
+            <ul>
+              <li>Одна сцена для одного рисунка</li>
+              <li>PNG для печати и соцсетей</li>
+              <li>Без подписки и автосписаний</li>
+            </ul>
+            <a class="btn btn-ghost" href="#upload">Оплатить</a>
+          </article>
+        </div>
+        <p class="fineprint">
+          Цены — пример для макета. Оплата после загрузки фото и проверки кадра.
+          Если результат не понравится — вернём генерацию.
+        </p>
+      </section>
+
+      <section class="section upload wrap" id="upload">
+        <div class="upload-panel">
+          <div>
+            <h2>Уже раскрасили?</h2>
+            <p>
+              Загрузите фото листа — и через полминуты получите тот же рисунок,
+              но уже внутри готовой сцены. Можно распечатать и повесить на стену.
+            </p>
+            <ul class="tips">
+              <li>Снимайте сверху, лист целиком в кадре</li>
+              <li>Ровный свет, без тени от руки</li>
+              <li>Фото ребёнка не нужно — только рисунок</li>
+            </ul>
+            <p class="price-note">Первая генерация — бесплатно, дальше 149 ₽ за картинку</p>
+          </div>
+
+          <form class="upload-form" id="upload-form">
+            <input id="photo" type="file" accept="image/*" hidden />
+            <label class="dropzone" id="dropzone" for="photo">
+              <span class="dropzone-icon" aria-hidden="true">+</span>
+              <strong>Выбрать фото рисунка</strong>
+              <span>JPG или PNG, до 20 МБ</span>
+            </label>
+            <img id="preview" class="preview" alt="Предпросмотр загруженного рисунка" hidden />
+            <button class="btn btn-primary btn-block" type="submit" id="upload-submit" disabled>
+              Оживить рисунок
+            </button>
+            <p class="form-note" id="form-note" role="status"></p>
+          </form>
+        </div>
+      </section>
+
+      <section class="section faq wrap" id="faq">
+        <h2>Вопросы пап</h2>
+        <div class="faq-list">
+          <details>
+            <summary>Подойдёт ли ребёнку 4 лет?</summary>
+            <p>
+              Да. В коллекции крупные детали и толстые контуры — их удобно обводить
+              в четыре года. Сложность указана на каждой карточке.
+            </p>
+          </details>
+          <details>
+            <summary>Что нужно, чтобы «оживить» рисунок?</summary>
+            <p>
+              Телефон и фото листа. Снимайте сверху, при дневном свете, чтобы лист
+              попал в кадр целиком. Если кадр неудачный — сайт подскажет и даст
+              переснять до оплаты.
+            </p>
+          </details>
+          <details>
+            <summary>Сколько ждать результат?</summary>
+            <p>
+              Обычно 30–60 секунд. Пока идёт генерация, страницу можно не закрывать:
+              результат появится на ней же.
+            </p>
+          </details>
+          <details>
+            <summary>Куда попадает фото рисунка?</summary>
+            <p>
+              Фото используется только для генерации и не публикуется без вашего
+              согласия. Детские лица в кадр не нужны — только лист с рисунком.
+            </p>
+          </details>
+          <details>
+            <summary>Можно ли распечатать результат?</summary>
+            <p>
+              Да, готовую сцену можно скачать в высоком разрешении и напечатать
+              на A4 или отправить бабушке в мессенджер.
+            </p>
+          </details>
+        </div>
       </section>
     </main>
 
-    <footer>
-      <p>© <span id="year">2026</span> · Сделано вручную, закоммичено автоматически.</p>
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <p>© <span id="year">2026</span> «Оживи» · сделано для пап и сыновей</p>
+        <nav aria-label="Подвал">
+          <a href="#library">Раскраски</a>
+          <a href="#pricing">Цена</a>
+          <a href="#faq">Вопросы</a>
+          <a href="#upload">Загрузить рисунок</a>
+        </nav>
+      </div>
     </footer>
 
-    <script>
-      document.getElementById('year').textContent = new Date().getFullYear();
-    </script>
+    <script src="script.js"></script>
   </body>
 </html>
